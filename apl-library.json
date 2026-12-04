@@ -1,0 +1,20 @@
+{
+  "name": "reverse_geocode",
+  "package": "reverse_geocode",
+  "version": "1.0.0",
+  "title": "مكتبة reverse_geocode — مكتبة reverse_geocode للغة APL للغة APL",
+  "description": "مكتبة reverse_geocode للغة APL. كلمات عربية للغة APL تلف حزمة reverse_geocode.",
+  "entry": "reverse_geocode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "reverse_geocode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "reverse_geocode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-reverse_geocode"
+}
